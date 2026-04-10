@@ -1,4 +1,5 @@
 # 默认忽略的文件
+#todo 复制一份gitignore 排除env文件和.idea的配置文件
 /shelf/
 /workspace.xml
 # 基于编辑器的 HTTP 客户端请求
